@@ -1,0 +1,85 @@
+name: milk_dairy_flutter
+description: Professional dairy management app for farmers, customers, and administrators.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.16.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Core
+  cupertino_icons: ^1.0.6
+  flutter_dotenv: ^5.1.0
+  
+  # State Management
+  provider: ^6.0.0
+  
+  # Backend/API
+  supabase_flutter: ^1.10.0
+  supabase: ^1.10.0
+  
+  # Database & Storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # Networking
+  http: ^1.1.0
+  dio: ^5.3.0
+  
+  # Authentication
+  local_auth: ^2.1.0
+  
+  # UI Components
+  flutter_svg: ^2.0.0
+  cached_network_image: ^3.3.0
+  lottie: ^2.4.0
+  intl: ^0.19.0
+  
+  # Date/Time
+  table_calendar: ^3.0.9
+  
+  # PDF Export
+  pdf: ^3.10.0
+  printing: ^5.11.0
+  
+  # Logger & Analytics
+  logger: ^2.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.6
+  flutter_gen: ^5.3.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/fonts/
+    - .env
+    - assets/animations/
+  
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
+        - asset: assets/fonts/Roboto-Bold.ttf
+          weight: 700
+
+flutter_gen:
+  output: lib/generated/assets.gen.dart
+  line_length: 80

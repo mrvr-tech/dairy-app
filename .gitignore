@@ -1,0 +1,91 @@
+# Flutter
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+*.iml
+.gradle/
+.idea/
+local.properties
+GeneratedPluginRegistrant.java
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+.idea/
+*.iws
+*.iml
+
+# Dependencies
+pubspec.lock
+.metadata
+
+# Android
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+/android/build/
+/android/.gradle/
+/android/.idea/
+/android/*.iml
+/android/local.properties
+
+# iOS
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/flutter_export_environment.sh
+/ios/Flutter/ephemeral/
+/ios/Pods/
+/ios/Podfile.lock
+*.pbxproj
+*.xcconfig
+*.xcworkspace/
+*.xcodeproj/
+
+# macOS
+/macos/Flutter/GeneratedPluginRegistrant.swift
+
+# Windows
+windows/flutter/generated_plugins.cmake
+windows/flutter/generated_plugins/
+windows/flutter/generated_app.rc
+
+# Linux
+linux/flutter/generated_plugin_registrant.cc
+linux/flutter/generated_plugins/
+linux/flutter/generated_app/
+
+# Web
+/build/web/
+/web/flutter_service_worker.js
+
+# Node modules (Admin Panel)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Admin Panel build
+admin_panel/dist/
+admin_panel/.vite/
+
+# Logs
+logs/
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
